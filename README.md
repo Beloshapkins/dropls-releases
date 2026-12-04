@@ -2,7 +2,7 @@
 
 Pair your devices once. Send files between Android, Mac, Windows, and Web without confirming every transfer.
 
-[**Android APK (0.9.25)**](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Android-0.9.25.apk) · [**macOS DMG (0.9.28)**](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Mac-0.9.28-arm64.dmg) · [**Windows EXE (0.9.26)**](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Windows-0.9.26-x64-Setup.exe) · [**Dropls Lite (Web PWA)**](https://lite.dropls.app/?mode=browser)
+[**Android APK (0.9.25)**](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Android-0.9.25.apk) · [**macOS DMG (0.9.31)**](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Mac-0.9.31-arm64.dmg) · [**Windows EXE (0.9.26)**](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Windows-0.9.26-x64-Setup.exe) · [**Dropls Lite (Web PWA)**](https://lite.dropls.app/?mode=browser)
 
 **Drop it. Please.**  
 **Fewer steps. More life.**
@@ -15,11 +15,11 @@ Dropls sends files and folders between Android, macOS, Windows, and Web over you
 
 ## Latest update — December 4, 2026 (Dropls Lite & WebRTC Speed)
 
-Android **0.9.25** · macOS **0.9.28** · Windows **0.9.26** · Web **Dropls Lite**
+Android **0.9.25** · macOS **0.9.31** · Windows **0.9.26** · Web **Dropls Lite**
 
 - **Dropls Lite (Web PWA & Telegram Mini App):** send and receive files over local Wi-Fi without installing an app via [lite.dropls.app](https://lite.dropls.app/?mode=browser) (Chrome/Safari PWA) or send directly from Telegram via [@DroplsLiteBot](https://t.me/DroplsLiteBot).
 - **Accelerated WebRTC P2P:** batched I/O (`512 KiB – 2 MiB`), adaptive DataChannel chunks, background disk writes on macOS, and throttled progress updates.
-- **macOS 0.9.28:** prevented background WebKit suspension while idle, added persistent approval for Dropls Lite senders, and reduced macOS Keychain prompts after updates to a single approval.
+- **macOS 0.9.31:** prevented background WebKit suspension while idle, added persistent approval for Dropls Lite senders, and reduced macOS Keychain prompts after updates to a single approval.
 - **Important note on Telegram:** **Telegram → Telegram** (between two Mini Apps on mobile or Telegram Web) completes transfers but cannot save files locally due to Telegram WebView restrictions. Use Telegram Mini App to send to **Mac, Windows, Android**, or **lite.dropls.app** — and open [lite.dropls.app](https://lite.dropls.app/?mode=browser) in Chrome/Safari to receive and save files without installing the native app.
 
 [Release notes, installers & SHA-256 checksums](https://github.com/Beloshapkins/dropls-releases/releases/tag/dropls-2026-12-lite)
@@ -30,7 +30,7 @@ Android **0.9.25** · macOS **0.9.28** · Windows **0.9.26** · Web **Dropls Lit
 | --- | --- | --- | --- |
 | Web / iPhone / Any | Lite (PWA) | Chrome or Safari on Wi-Fi | [Open lite.dropls.app](https://lite.dropls.app/?mode=browser) |
 | Android | 0.9.25 | Android 10 or later | [APK](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Android-0.9.25.apk) |
-| Mac | 0.9.28 | macOS 13 or later, Apple silicon | [DMG](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Mac-0.9.28-arm64.dmg) |
+| Mac | 0.9.31 | macOS 13 or later, Apple silicon | [DMG](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Mac-0.9.31-arm64.dmg) |
 | Windows | 0.9.26 | Windows 10 or 11, x64 | [EXE](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Windows-0.9.26-x64-Setup.exe) |
 | Linux (preview) | 0.9.14 | Ubuntu / Debian x64 | [DEB](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-lite/Dropls-Linux-0.9.14-amd64.deb) |
 
