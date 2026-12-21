@@ -24,7 +24,7 @@ All desktop versions of Dropls (**macOS, Windows, and Linux**) now run on a sing
 
 | Platform | Version | Download / Store |
 |---|---|---|
-| **macOS** (Apple Silicon, macOS 13+) | `0.9.47` | [Dropls-Mac-0.9.47-arm64.dmg](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Mac-0.9.47-arm64.dmg) (`7.4 MB`) |
+| **macOS** (Apple Silicon, macOS 13+) | `0.9.48` | [Dropls-Mac-0.9.48-arm64.dmg](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Mac-0.9.48-arm64.dmg) (`7.4 MB`) |
 | **Windows** (Windows 10/11 x64) | `0.9.41` | [Dropls-Windows-0.9.42-x64-Setup.exe](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Windows-0.9.42-x64-Setup.exe) (`4.4 MB`) · [Microsoft Store ↗](https://apps.microsoft.com/detail/9NQSCR02C1BR) |
 | **Linux** (Ubuntu / Debian x64) | `0.9.42` | [Dropls-Linux-0.9.42-amd64.deb](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Linux-0.9.42-amd64.deb) (`8.1 MB`) · [Snap Store ↗](https://snapcraft.io/dropls) |
 | **Android** (Android 10+ / Android TV) | `0.9.35` | [Dropls-Android-0.9.35.apk](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Android-0.9.35.apk) |
@@ -50,7 +50,7 @@ All desktop versions of Dropls (**macOS, Windows, and Linux**) now run on a sing
 
 | Платформа | Версия | Установщик / Магазин |
 |---|---|---|
-| **macOS** (Apple Silicon, macOS 13+) | `0.9.47` | [Dropls-Mac-0.9.47-arm64.dmg](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Mac-0.9.47-arm64.dmg) (`7.4 МБ`) |
+| **macOS** (Apple Silicon, macOS 13+) | `0.9.48` | [Dropls-Mac-0.9.48-arm64.dmg](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Mac-0.9.48-arm64.dmg) (`7.4 МБ`) |
 | **Windows** (Windows 10/11 x64) | `0.9.41` | [Dropls-Windows-0.9.42-x64-Setup.exe](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Windows-0.9.42-x64-Setup.exe) (`4.4 МБ`) · [Microsoft Store ↗](https://apps.microsoft.com/detail/9NQSCR02C1BR) |
 | **Linux** (Ubuntu / Debian x64) | `0.9.42` | [Dropls-Linux-0.9.42-amd64.deb](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Linux-0.9.42-amd64.deb) (`8.1 МБ`) · [Snap Store ↗](https://snapcraft.io/dropls) |
 | **Android** (Android 10+ / Android TV) | `0.9.35` | [Dropls-Android-0.9.35.apk](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Android-0.9.35.apk) |
