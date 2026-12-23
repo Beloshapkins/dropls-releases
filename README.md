@@ -7,8 +7,8 @@ No cloud · No compression · No accounts · TLS + SHA‑256
 
 [![Website](https://img.shields.io/badge/Website-dropls.app-6486ff?style=flat-square)](https://dropls.app)
 [![Dropls Lite](https://img.shields.io/badge/Web_Lite-lite.dropls.app-2AABEE?style=flat-square)](https://lite.dropls.app/?mode=browser)
-[![Latest Release](https://img.shields.io/badge/Release-dropls--2026--12--rust-4fca8c?style=flat-square)](https://github.com/Beloshapkins/dropls-releases/releases/tag/dropls-2026-12-rust)
-[![Powered by Rust](https://img.shields.io/badge/Desktop_Core-Rust_%2B_Tauri_v2-f74c00?style=flat-square)](https://github.com/Beloshapkins/dropls-releases/releases/tag/dropls-2026-12-rust)
+[![Latest Release](https://img.shields.io/badge/Release-dropls--2026--12--update-4fca8c?style=flat-square)](https://github.com/Beloshapkins/dropls-releases/releases/tag/dropls-2026-12-update)
+[![Powered by Rust](https://img.shields.io/badge/Desktop_Core-Rust_%2B_Tauri_v2-f74c00?style=flat-square)](https://github.com/Beloshapkins/dropls-releases/releases/tag/dropls-2026-12-update)
 
 **[English](#-english)** · **[Русский](#-русский)**
 
@@ -18,50 +18,42 @@ No cloud · No compression · No accounts · TLS + SHA‑256
 
 ## 🇬🇧 English
 
-### Latest Release — Full Desktop Migration to Rust + Tauri v2 (`dropls-2026-12-rust`)
+### Latest Release — `dropls-2026-12-update`
 
-All desktop versions of Dropls (**macOS, Windows, and Linux**) now run on a single native **Rust core (`dropls-core`)** with **Tauri v2** — making the app dramatically **faster, lighter, and more stable**.
+All desktop versions (**macOS, Windows, Linux**) run on the native **Rust core (`dropls-core`) + Tauri v2** (~12–69 MB RAM, 1–3% idle CPU, tiny native installers).
 
 | Platform | Version | Download / Store |
 |---|---|---|
-| **macOS** (Apple Silicon, macOS 13+) | `0.9.48` | [Dropls-Mac-0.9.48-arm64.dmg](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Mac-0.9.48-arm64.dmg) (`7.4 MB`) |
-| **Windows** (Windows 10/11 x64) | `0.9.41` | [Dropls-Windows-0.9.42-x64-Setup.exe](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Windows-0.9.42-x64-Setup.exe) (`4.4 MB`) · [Microsoft Store ↗](https://apps.microsoft.com/detail/9NQSCR02C1BR) |
-| **Linux** (Ubuntu / Debian x64) | `0.9.42` | [Dropls-Linux-0.9.42-amd64.deb](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Linux-0.9.42-amd64.deb) (`8.1 MB`) · [Snap Store ↗](https://snapcraft.io/dropls) |
-| **Android** (Android 10+ / Android TV) | `0.9.35` | [Dropls-Android-0.9.35.apk](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Android-0.9.35.apk) |
-| **Checksums** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/SHA256SUMS.txt) |
-
-#### Why we moved to Rust — and what it delivers
-- **Dramatically lower RAM & battery usage:** background memory dropped from **~370 MB** down to **~12–69 MB**, and idle CPU usage dropped to **1–3%** with zero background spikes.
-- **Tiny installers & instant startup:** lightweight native binaries (`4.4 MB` Windows Setup, `7.4 MB` macOS DMG, `8.1 MB` Linux DEB) instead of heavy Electron bundles.
-- **One unified, rock-solid core (`dropls-core`):** identical protocol, TLS + SHA‑256 verification, device discovery, clipboard sending, and corporate network support across macOS, Windows, and Linux.
+| **macOS** (Apple Silicon, macOS 13+) | `0.9.50` | [Dropls-Mac-0.9.50-arm64.dmg](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-update/Dropls-Mac-0.9.50-arm64.dmg) (`7.4 MB`) |
+| **Windows** (Windows 10/11 x64) | `0.9.43` | [Dropls-Windows-0.9.43-x64-Setup.exe](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-update/Dropls-Windows-0.9.43-x64-Setup.exe) (`4.4 MB`) · [Microsoft Store ↗](https://apps.microsoft.com/detail/9NQSCR02C1BR) |
+| **Linux** (Ubuntu / Debian x64) | `0.9.44` | [Dropls-Linux-0.9.44-amd64.deb](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-update/Dropls-Linux-0.9.44-amd64.deb) (`8.1 MB`) · [Snap Store ↗](https://snapcraft.io/dropls) |
+| **Android** (Android 10+ / Android TV) | `0.9.36` | [Dropls-Android-0.9.36.apk](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-update/Dropls-Android-0.9.36.apk) |
+| **Checksums** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-update/SHA256SUMS.txt) |
 
 #### What's new in this update
-- **Large-file preparation animation (all platforms):** while hashing large videos before transfer, small bubbles burst around the center bubble with a clear **“Preparing file…”** status so you always know the app is working.
-- **Full EN/RU system tray localization:** tray menu actions (`Open Dropls`, `Hide / Resume discovery`, `Quit Dropls`) automatically follow your selected interface language on all desktops.
-- **UI & Store polish:** sleek circular dialog close button, cleaner Appearance card, fixed Linux dock icon, and fresh builds on **Microsoft Store** and **Snap Store**.
+- **Double-click / double-tap empty area to clear clipboard (all platforms):** double-click (or double-tap on Android) anywhere on the empty canvas to dismiss clipboard content with a popping bubble burst — on by default, toggleable in **Settings → Clipboard**.
+- **Android Background discovery (`0.9.36`):** new option under **Settings → Availability** keeps your phone discoverable while locked (even 24h+) with a faster-battery-drain note.
+- **UI & localization fixes:** translated MCP status (`Ready · local to this computer`), pixel-centered dialog close cross across all desktops (including Windows), fixed macOS autostart & Local Network labels, and added EN translation for Linux launch-at-login.
+- **Store updates:** fresh builds submitted to **Microsoft Store** (`0.9.43`) and **Snap Store** (`0.9.44`).
 
 ---
 
 ## 🇷🇺 Русский
 
-### Актуальный релиз — Полный переход десктопов на Rust + Tauri v2 (`dropls-2026-12-rust`)
+### Актуальный релиз — `dropls-2026-12-update`
 
-Все десктопные версии Dropls (**macOS, Windows и Linux**) теперь работают на едином нативном ядре **`dropls-core` на Rust** и лёгкой оболочке **Tauri v2**. Приложение стало заметно **быстрее, легче и стабильнее**.
+Все десктопные версии (**macOS, Windows и Linux**) работают на едином нативном ядре **`dropls-core` на Rust + Tauri v2** (~12–69 МБ ОЗУ в фоне, 1–3% CPU, компактные установщики).
 
 | Платформа | Версия | Установщик / Магазин |
 |---|---|---|
-| **macOS** (Apple Silicon, macOS 13+) | `0.9.48` | [Dropls-Mac-0.9.48-arm64.dmg](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Mac-0.9.48-arm64.dmg) (`7.4 МБ`) |
-| **Windows** (Windows 10/11 x64) | `0.9.41` | [Dropls-Windows-0.9.42-x64-Setup.exe](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Windows-0.9.42-x64-Setup.exe) (`4.4 МБ`) · [Microsoft Store ↗](https://apps.microsoft.com/detail/9NQSCR02C1BR) |
-| **Linux** (Ubuntu / Debian x64) | `0.9.42` | [Dropls-Linux-0.9.42-amd64.deb](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Linux-0.9.42-amd64.deb) (`8.1 МБ`) · [Snap Store ↗](https://snapcraft.io/dropls) |
-| **Android** (Android 10+ / Android TV) | `0.9.35` | [Dropls-Android-0.9.35.apk](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/Dropls-Android-0.9.35.apk) |
-| **Контрольные суммы** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-rust/SHA256SUMS.txt) |
-
-#### Почему мы перешли на Rust и что это дало
-- **В разы меньше памяти и расхода батареи:** потребление ОЗУ в фоне снизилось с **~370 МБ** до **~12–69 МБ**, а нагрузка на процессор в фоне — до **1–3%** без постоянных скачков.
-- **Компактные установщики и мгновенный запуск:** вместо тяжёлого Electron — лёгкий нативный бинарник (`4.4 МБ` на Windows, `7.4 МБ` на macOS, `8.1 МБ` на Linux).
-- **Единое быстрое и стабильное ядро (`dropls-core`):** одинаковый протокол, TLS + SHA‑256, обнаружение устройств, буфер обмена и корпоративная сеть на macOS, Windows и Linux.
+| **macOS** (Apple Silicon, macOS 13+) | `0.9.50` | [Dropls-Mac-0.9.50-arm64.dmg](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-update/Dropls-Mac-0.9.50-arm64.dmg) (`7.4 МБ`) |
+| **Windows** (Windows 10/11 x64) | `0.9.43` | [Dropls-Windows-0.9.43-x64-Setup.exe](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-update/Dropls-Windows-0.9.43-x64-Setup.exe) (`4.4 МБ`) · [Microsoft Store ↗](https://apps.microsoft.com/detail/9NQSCR02C1BR) |
+| **Linux** (Ubuntu / Debian x64) | `0.9.44` | [Dropls-Linux-0.9.44-amd64.deb](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-update/Dropls-Linux-0.9.44-amd64.deb) (`8.1 МБ`) · [Snap Store ↗](https://snapcraft.io/dropls) |
+| **Android** (Android 10+ / Android TV) | `0.9.36` | [Dropls-Android-0.9.36.apk](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-update/Dropls-Android-0.9.36.apk) |
+| **Контрольные суммы** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-releases/releases/download/dropls-2026-12-update/SHA256SUMS.txt) |
 
 #### Что нового в этом обновлении
-- **Анимация подготовки больших файлов (все платформы):** пока перед отправкой считается контрольная сумма большого видео, вокруг центрального пузырька вылетают и лопаются мелкие пузырьки со статусом **«Подготовка файла…»**.
-- **Полная локализация трея (RU/EN):** пункты меню трея автоматически переключаются вслед за языком интерфейса на всех десктопах.
-- **Полировка интерфейса и сторов:** аккуратная круглая кнопка закрытия в диалогах, гармоничная карточка «Оформление», исправленная иконка в доке Linux, свежие сборки в **Microsoft Store** и **Snap Store**.
+- **Сброс буфера двойным кликом / нажатием (все платформы):** двойной клик (или двойной тап на Android) по пустому месту экрана сбрасывает буфер обмена с лопающимися пузырьками — включено по умолчанию, выключается в **Настройки → Буфер обмена**.
+- **Android «Обнаружение в фоне» (`0.9.36`):** новый переключатель в **Настройки → Доступность** удерживает телефон видимым при заблокированном экране (даже спустя сутки) с предупреждением о повышенном расходе батареи.
+- **Исправления интерфейса и локализации:** переведён статус MCP на английский (`Ready · local to this computer`), отцентрирован крестик закрытия диалогов на всех десктопах (включая Windows), исправлены подписи автозапуска и локальной сети на macOS и английский перевод автозапуска на Linux.
+- **Обновления в сторах:** свежие сборки отправлены в **Microsoft Store** (`0.9.43`) и **Snap Store** (`0.9.44`).
