@@ -26,7 +26,7 @@ All desktop versions (**macOS, Windows, Linux**) run on the unified native **Rus
 | **macOS** (Apple Silicon, macOS 13+) | `0.9.58` | [Dropls-Mac-0.9.58-arm64.dmg](https://github.com/Beloshapkins/dropls-releases/releases/download/v0.9.58/Dropls-Mac-0.9.58-arm64.dmg) (`12 MB`) |
 | **Windows** (Windows 10/11 x64) | `0.9.53` | [Dropls-Windows-0.9.53-x64-Setup.exe](https://github.com/Beloshapkins/dropls-releases/releases/download/v0.9.58/Dropls-Windows-0.9.53-x64-Setup.exe) (`7.9 MB`) · [Microsoft Store ↗](https://apps.microsoft.com/detail/9NQSCR02C1BR) |
 | **Linux** (Ubuntu / Debian x64) | `0.9.51` | [Dropls_0.9.51_amd64.deb](https://github.com/Beloshapkins/dropls-releases/releases/download/v0.9.58/Dropls_0.9.51_amd64.deb) (`13 MB`) · [Snap Store ↗](https://snapcraft.io/dropls) |
-| **Android** (Android 10+ / Android TV) | `0.9.50` | [Dropls-Android-0.9.50.apk](https://github.com/Beloshapkins/dropls-releases/releases/download/v0.9.58/Dropls-Android-0.9.50.apk) (`23 MB`) |
+| **Android** (Android 10+ / Android TV) | `0.9.50` | [Dropls-Android-0.9.50.apk](https://github.com/Beloshapkins/dropls-releases/releases/download/android-v0.9.50/Dropls-Android-0.9.50.apk) (`23 MB`) · [Release `android-v0.9.50` ↗](https://github.com/Beloshapkins/dropls-releases/releases/tag/android-v0.9.50) (Obtainium / APKUpdater) |
 | **Checksums** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-releases/releases/download/v0.9.58/SHA256SUMS.txt) |
 
 #### What's new in `v0.9.58`
@@ -49,7 +49,7 @@ All desktop versions (**macOS, Windows, Linux**) run on the unified native **Rus
 | **macOS** (Apple Silicon, macOS 13+) | `0.9.58` | [Dropls-Mac-0.9.58-arm64.dmg](https://github.com/Beloshapkins/dropls-releases/releases/download/v0.9.58/Dropls-Mac-0.9.58-arm64.dmg) (`12 МБ`) |
 | **Windows** (Windows 10/11 x64) | `0.9.53` | [Dropls-Windows-0.9.53-x64-Setup.exe](https://github.com/Beloshapkins/dropls-releases/releases/download/v0.9.58/Dropls-Windows-0.9.53-x64-Setup.exe) (`7.9 МБ`) · [Microsoft Store ↗](https://apps.microsoft.com/detail/9NQSCR02C1BR) |
 | **Linux** (Ubuntu / Debian x64) | `0.9.51` | [Dropls_0.9.51_amd64.deb](https://github.com/Beloshapkins/dropls-releases/releases/download/v0.9.58/Dropls_0.9.51_amd64.deb) (`13 МБ`) · [Snap Store ↗](https://snapcraft.io/dropls) |
-| **Android** (Android 10+ / Android TV) | `0.9.50` | [Dropls-Android-0.9.50.apk](https://github.com/Beloshapkins/dropls-releases/releases/download/v0.9.58/Dropls-Android-0.9.50.apk) (`23 МБ`) |
+| **Android** (Android 10+ / Android TV) | `0.9.50` | [Dropls-Android-0.9.50.apk](https://github.com/Beloshapkins/dropls-releases/releases/download/android-v0.9.50/Dropls-Android-0.9.50.apk) (`23 МБ`) · [Релиз `android-v0.9.50` ↗](https://github.com/Beloshapkins/dropls-releases/releases/tag/android-v0.9.50) (Obtainium / APKUpdater) |
 | **Контрольные суммы** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-releases/releases/download/v0.9.58/SHA256SUMS.txt) |
 
 #### Что нового в `v0.9.58`
